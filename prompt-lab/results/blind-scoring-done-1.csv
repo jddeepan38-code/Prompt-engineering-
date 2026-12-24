@@ -1,0 +1,383 @@
+﻿code,job,input,output,correct,faithful,format,tone,note
+B001,summarise,S1,"**Summary:**
+
+On Thursday, 12 February, the water supply to Narmada Hostel will be shut off from 9:00 am to 4:00 pm due to municipal pipeline repairs. 
+
+**Key instructions for residents:**
+* **Store water** the night before.
+* **Drinking water cans** will be available on the ground floor near the mess from 8:30 am.
+* **The laundry room** will remain closed until 5:00 pm.
+* **Medical needs:** Contact the warden's office (Room N-001) in advance if water is required for medical reasons.",2,2,1,1,
+B002,extract,E3,"Here are the details from the lost-and-found message:
+
+* **Status:** Lost
+* **Item:** Grey hoodie with a robotics club logo
+* **Location Lost:** Bench outside the canteen
+* **Time Lost:** ~1:15 PM (quarter past 1 in the afternoon)
+* **Date Lost:** Today (20 March)
+* **Owner's Location:** Room D-07, Day scholars' rest room
+* **Reward:** Chocolates",2,2,1,1,
+B003,extract,E1,"{
+  ""item"": ""water bottle"",
+  ""colour"": ""black"",
+  ""place"": ""central library reading hall"",
+  ""date_lost"": ""2026-01-14"",
+  ""time"": ""15:00"",
+  ""contact_room"": ""K-214"",
+  ""reward_offered"": false
+}",2,2,1,1,
+B004,summarise,S5,"- Mini-project submission deadline moves to 27 November.
+- Include an ER diagram and at least 15 sample rows per table in the report.
+- Demos are in Lab C-112, with 10 minutes per team; schedule posted by 22 November.",2,2,1,1,
+B005,extract,E1,"{""item"": ""water bottle"", ""colour"": ""black"", ""place"": ""central library reading hall"", ""date_lost"": ""2026-01-14"", ""time"": ""15:00"", ""contact_room"": ""K-214"", ""reward_offered"": false}",2,2,1,1,
+B006,summarise,S2,"**Summary:**
+
+Starting March 1, library borrowing rules change as follows:
+* **Final-year students:** Can borrow up to 6 books for 21 days.
+* **Other undergraduates:** Remain at the current limit of 4 books for 14 days.
+* **Fines:** Remain at 5 rupees per book per day.
+* **E-books:** Do not count toward these limits.
+* **Penalties:** Books overdue by more than 30 days will block further borrowing until returned. 
+
+For questions, contact library@riverbend.example.",2,2,1,1,
+B007,extract,E2,"Here are the details from the lost-and-found message:
+
+* **Item:** Blue Casio calculator (Model: FX-991)
+* **When:** Thursday, 5th February (after yesterday's maths exam)
+* **Where:** Exam Hall B
+* **Reward:** 200 INR
+* **Contact:** Narmada, Room/Hostel N-118",2,2,1,1,
+B008,summarise,S1,"- Water supply off on Thursday, 12 February, from 9:00 am to 4:00 pm.
+- Store water the night before and get drinking water cans from the ground floor near the mess from 8:30 am.
+- Medical water needs: contact warden's office (room N-001) in advance. Laundry closed till 5:00 pm.",2,2,1,1,
+B009,email,M1,"Subject: Extension request for CS-305 mini-project report
+
+Dear Prof. S. Iyer,
+
+Could I please have two more days, until 29 November, to submit the CS-305 mini-project report? 
+
+I had viral fever from 22 to 25 November, which delayed my work. A doctor's note is attached as evidence.
+
+Thank you.
+
+Neha Kulkarni
+23CS041",2,2,1,1,
+B010,extract,E2,"{
+  ""item"": ""scientific calculator"",
+  ""colour"": ""blue"",
+  ""place"": ""exam hall B"",
+  ""date_lost"": ""2026-02-05"",
+  ""time"": null,
+  ""contact_room"": ""N-118"",
+  ""reward_offered"": true
+}",2,2,1,1,
+B011,summarise,S1,"- Water supply to Narmada Hostel will be off on Thursday, 12 February, from 9:00 am to 4:00 pm.
+- Drinking water cans will be available on the ground floor near the mess from 8:30 am.
+- Contact the warden's office in room N-001 in advance for medical water needs.",2,2,1,1,
+B012,extract,E2,"{
+  ""item"": ""calculator"",
+  ""colour"": ""blue"",
+  ""place"": ""exam hall B"",
+  ""date_lost"": ""2026-02-05"",
+  ""time"": null,
+  ""contact_room"": ""N-118"",
+  ""reward_offered"": true
+}",2,2,1,1,
+B013,extract,E5,"{
+  ""item"": ""earring"",
+  ""colour"": ""silver"",
+  ""place"": ""lab C-112 or the corridor near it"",
+  ""date_lost"": ""2026-04-02"",
+  ""time"": ""10:30"",
+  ""contact_room"": ""K-302"",
+  ""reward_offered"": true
+}",2,2,1,1,
+B014,summarise,S2,"- From 1 March, final-year students can borrow up to 6 books for 21 days.
+- All other undergraduates keep the limit of 4 books for 14 days.
+- Return overdue books within 30 days to avoid losing borrowing rights.",2,2,1,1,
+B015,summarise,S3,"- Robotics Club takes part in the Coimbatore contest on 18 October, with trials for two teams of three on 25 September.
+- Club budget request of 18,000 rupees for sensors and batteries was approved.
+- Lab sessions move to Fridays from 4:30 pm to 6:30 pm in room D-204.",2,2,1,1,
+B016,email,M5,"Subject: Request to waive late fine – Sneha Patil (B.Sc. Second Year)
+
+Dear Librarian,
+
+I am writing to request a waiver for a late fine of 35 rupees applied to my library account. 
+
+I attempted to renew my books online on 11th October, but the library portal was down throughout the day, preventing me from completing the renewal. I have a screenshot of the error page as proof, which I can provide if needed. 
+
+Could you please kindly cancel this fine? Thank you for your time and understanding.
+
+Sincerely,
+
+Sneha Patil  
+B.Sc. Second Year  
+Library ID: [Insert ID Number]",2,2,1,1,
+B017,email,M3,"Subject: Update request: Data Analyst internship application (Reference LA-INT-2291)
+
+Dear Ms. Farah Siddiqui,
+
+I am writing to politely request an update on my data analyst internship application submitted on 3 November under reference LA-INT-2291. 
+
+I am asking because I have received another offer and must reply to them by 10 December. I would love to know my status with Lumen Analytics before making my final decision.
+
+Thank you for your time and consideration.
+
+Rohan Das
+Final-year B.Tech student",2,2,1,1,
+B018,email,M4,"Subject: Absence from planning meeting
+
+Dear Aisha,
+
+I am so sorry I missed our planning meeting on 9 September. I had to rush to the hospital with a family member and could not make it or let you know in time. 
+
+Could you please send me the notes from the meeting? I want to make sure I am fully up to speed with everything we discussed. 
+
+To make up for my absence, I would be more than happy to take on the poster task for our upcoming events. Just let me know what needs to be done.
+
+Thank you so much for understanding!
+
+Best,
+Kabir Sharma",2,2,1,1,
+B019,extract,E5,"Here are the details extracted from the lost-and-found message:
+
+* **Item Lost:** Silver earring (single, small hoop) — noted as having sentimental value (grandmother's).
+* **Location Lost:** Lab C-112 or the nearby corridor.
+* **Date:** April 2.
+* **Time:** Between 10:30 AM and 11:00 AM.
+* **Owner's Location / Contact Point:** Room K-302.
+* **Reward:** The canteen's best samosas.",2,2,1,1,
+B020,email,M1,"Subject: Extension Request for CS-305 Mini-Project Report - Neha Kulkarni (23CS041)
+
+Dear Professor Iyer,
+
+I am writing to request a two-day extension for submitting the CS-305 mini-project report, moving the deadline from the current date to 29 November. 
+
+Unfortunately, I was down with a viral fever from 22 November to 25 November, which delayed my progress on the final write-up. I have attached the doctor's note for your reference. 
+
+Thank you for your time and understanding. 
+
+Sincerely,
+
+Neha Kulkarni  
+Roll Number: 23CS041  
+CS-305 Databases",2,2,1,1,
+B021,summarise,S4,"- HackRiver 2026 was held on 7 and 8 November in the Central Library's new innovation hall.
+- Winning team Byte Brigade won 25,000 rupees and a partner software company visit.",2,2,1,1,
+B022,email,M5,"Subject: Request to cancel late fine
+
+Dear Librarian,
+
+I am writing to request the cancellation of my late fine of 35 rupees. I tried to renew my book online on 11 October, but the portal was down all day, and I have a screenshot as evidence. 
+
+Thank you for your time and help.
+
+Sincerely,
+
+Sneha Patil
+B.Sc. second year",2,2,1,1,
+B023,extract,E3,"{
+  ""item"": ""hoodie"",
+  ""colour"": ""grey"",
+  ""place"": ""bench outside the canteen"",
+  ""date_lost"": ""2026-03-20"",
+  ""time"": ""13:15"",
+  ""contact_room"": ""D-07"",
+  ""reward_offered"": true
+}",2,2,1,1,
+B024,email,M1,"Subject: Extension Request for CS-305 Databases Mini-Project Report
+
+Dear Prof. S. Iyer,
+
+I am writing to respectfully request an extension of two more days to submit my mini-project report for CS-305 Databases, with a new proposed submission date of 29 November. 
+
+Unfortunately, I was down with a viral fever from 22 to 25 November and was unable to complete the work during that period. I have attached the doctor's note for your reference. 
+
+Thank you for your time and understanding.
+
+Neha Kulkarni
+23CS041",2,2,1,1,
+B025,email,M4,"Subject: So sorry I missed the meeting on Sept 9 / Poster task!
+
+Hi Aisha,
+
+I am so sorry I missed our planning meeting on September 9th—I ended up having to rush to the hospital with a family member and couldn't make it. Everything is okay now, thankfully! 
+
+Could you please send me the notes or let me know what I missed? 
+
+Also, I'd love to help out with the upcoming event—put me down for the poster task! Let me know if there are any specific guidelines I should follow for the design. 
+
+Thanks so much, and sorry again for being absent.
+
+Best,
+
+Kabir Sharma",2,2,1,1,
+B026,summarise,S2,"- From 1 March, final-year students can borrow up to 6 books for 21 days.
+- Other undergraduates keep the limit of 4 books for 14 days, with late fines at 5 rupees per book per day.
+- Borrowing is blocked for students with books overdue by more than 30 days until returned.",2,2,1,1,
+B027,email,M5,"Subject: Request to cancel late fine
+
+Dear The Librarian,
+
+I am writing to kindly request the cancellation of a late fine of 35 rupees currently charged to my account. 
+
+I tried to renew my borrowed books online on 11 October, but the library portal was down all day, making it impossible for me to complete the renewal. I have taken a screenshot of the error message on the portal as proof and can share it if needed. 
+
+Thank you for your time and understanding.
+
+Sneha Patil
+B.Sc. second year",2,2,1,1,
+B028,email,M2,"Subject: Request to move to a lower floor room
+
+Dear Warden,
+
+Please could I be moved to a room on a lower floor? I recently suffered a knee injury from a sports accident, and climbing the stairs will be very painful for the next 6 weeks. I can share the physiotherapist's letter as evidence. 
+
+Thank you for your time and help.
+
+Sincerely,
+Divya Menon, room K-214",2,2,1,1,
+B029,extract,E3,"{""item"": ""hoodie"", ""colour"": ""grey"", ""place"": ""bench outside the canteen"", ""date_lost"": ""2026-03-20"", ""time"": ""13:15"", ""contact_room"": ""D-07"", ""reward_offered"": true}",2,2,1,1,
+B030,summarise,S5,"Here is a summary of the updates for the CS-305 (Databases) mini-project from Prof. S. Iyer:
+
+* **Deadline:** Extended by one week to **27 November** (due to an extra holiday). Early submissions can be resubmitted once without penalty.
+* **Report Requirements:** Must now include an **ER diagram** and a minimum of **15 sample rows per table**.
+* **Demos:** Relocated to **Lab C-112** (instead of the classroom). Each team has 10 minutes, and the schedule will be posted on the portal by **22 November**.",2,2,1,1,
+B031,summarise,S4,"- Over 220 students in 61 teams joined HackRiver 2026 on 7 and 8 November in the Central Library's new innovation hall.
+- Team Byte Brigade won 25,000 rupees and a company visit for creating an attendance-warning tool.
+- The 24-hour event used 30% less printed paper than last year by moving registration online.",2,2,1,1,
+B032,email,M4,"Subject: Planning meeting notes and poster task
+
+Dear Aisha Khan,
+
+Could you please send me the notes from our planning meeting on 9 September and forgive me for missing it? I was at the hospital with a family member. I would still love to help out, and I can take on the poster task. 
+
+Thank you,
+
+Kabir Sharma",2,2,1,1,
+B033,summarise,S5,"- The submission deadline is moved from 20 November to 27 November.
+- Reports must now include an ER diagram and at least 15 sample rows per table.
+- Demos will be in Lab C-112 for 10 minutes per team, with the schedule posted on 22 November.",2,2,1,1,
+B034,extract,E4,"Here are the details from the lost-and-found message:
+
+* **Item lost:** A set of keys (two keys)
+* **Distinguishing feature:** Red keychain shaped like a guitar
+* **Location:** Basketball court
+* **Time/Date:** Monday evening (exact time unknown)
+* **Where to return/Contact:** Help Desk",2,2,1,1,
+B035,email,M2,"Subject: Request for room change to a lower floor
+
+Dear Warden,
+
+I am writing to politely request a room change to a lower floor in Kaveri Hostel. 
+
+Recently, I suffered a knee injury from a sports accident, and climbing the stairs to my current room K-214 has become extremely painful. My doctor has advised me to avoid stairs for the next 6 weeks to ensure proper healing. I would be very grateful if I could be relocated to a room on the ground or first floor to accommodate this medical restriction. 
+
+I am happy to share the physiotherapist's letter with you for verification whenever required. Thank you for your time, understanding, and kind assistance with this matter.
+
+Thank you,
+
+Divya Menon",2,2,1,1,
+B036,extract,E5,"{
+  ""item"": ""earring"",
+  ""colour"": ""silver"",
+  ""place"": ""lab C-112 or the corridor near it"",
+  ""date_lost"": ""2026-04-02"",
+  ""time"": ""10:30"",
+  ""contact_room"": ""K-302"",
+  ""reward_offered"": true
+}",2,2,1,1,
+B037,summarise,S3,"**Summary of the Robotics Club Meeting (3 September):**
+
+* **Competition:** Participating in the inter-college line-follower contest in Coimbatore on 18 October; team selection trials will be held on 25 September.
+* **Budget:** The Student Activities Office approved 18,000 rupees for sensors and batteries.
+* **Lab Schedule:** Lab sessions are changing to Fridays from 4:30 pm to 6:30 pm in room D-204.
+* **Next Meeting:** 17 September.",2,2,1,1,
+B038,email,M3,"Subject: Update on Data Analyst Internship Application (Reference: LA-INT-2291)
+
+Dear Ms. Farah Siddiqui,
+
+I hope this email finds you well. 
+
+I am writing to politely request an update regarding my application for the data analyst internship at Lumen Analytics, submitted on 3 November under reference LA-INT-2291. 
+
+I am very enthusiastic about the opportunity to join your team. However, I have recently received another offer and am required to provide them with a final decision by 10 December. Lumen Analytics remains my preferred choice, and I would deeply appreciate knowing my status with you before I make my final commitment. 
+
+Thank you very much for your time, consideration, and assistance with this request.
+
+Sincerely,
+
+Rohan Das",2,2,1,1,
+B039,extract,E4,"{
+  ""item"": ""keys"",
+  ""colour"": ""red"",
+  ""place"": ""basketball court"",
+  ""date_lost"": null,
+  ""time"": null,
+  ""contact_room"": null,
+  ""reward_offered"": false
+}",2,2,1,1,
+B040,extract,E4,"{
+  ""item"": ""keys"",
+  ""colour"": ""red"",
+  ""place"": ""basketball court"",
+  ""date_lost"": null,
+  ""time"": null,
+  ""contact_room"": null,
+  ""reward_offered"": false
+}",2,2,1,1,
+B041,email,M2,"Subject: Request for room change to a lower floor due to injury - Divya Menon (Room K-214)
+
+Respected Warden,
+
+I hope this email finds you well. 
+
+My name is Divya Menon, and I am writing to you from room K-214 in Kaveri Hostel. 
+
+Unfortunately, I recently met with a sports accident and sustained a knee injury. As per my doctor's strict advice, I need to avoid climbing stairs for the next six weeks, as doing so causes me severe pain and could hinder my recovery. 
+
+Given my current condition, navigating the stairs to reach my room on the upper floor has become extremely difficult. Therefore, I kindly request you to consider shifting me to a room on the ground floor or a lower floor for the duration of my recovery. 
+
+I would be happy to share a copy of my physiotherapist's letter and medical prescription for your reference. 
+
+Thank you very much for your time, understanding, and assistance. 
+
+Warm regards,
+
+Divya Menon  
+Room K-214  
+Kaveri Hostel  
+[Your Phone Number]",2,2,1,1,
+B042,extract,E1,"Here are the details from the lost-and-found message:
+
+* **Item:** Black bottle (Milton brand, with stickers)
+* **Date Lost:** January 14
+* **Time Lost:** Around 3:00 PM
+* **Location Lost:** Central Library reading hall
+* **Drop-off Location for Finder:** Room K-214, Kaveri Hostel",2,2,1,1,
+B043,summarise,S4,"**Summary:**
+
+HackRiver 2026, a 24-hour campus hackathon held on November 7–8, drew a record 220+ students across 61 teams to build solutions for campus problems. The winning team, Byte Brigade, created an attendance-warning app, earning 25,000 rupees and a tech company visit. Additionally, the event reduced printed paper usage by 30% through online registration.",2,2,1,1,
+B044,summarise,S3,"- Two teams of three will be chosen on 25 September for the 18 October contest in Coimbatore.
+- The Student Activities Office approved 18,000 rupees for sensors and batteries.
+- Lab sessions move to Fridays, 4:30 pm to 6:30 pm, in room D-204, with the next meeting on 17 September.",2,2,1,1,
+B045,email,M3,"Subject: Following up: Data Analyst Internship Application (Ref: LA-INT-2291) - Rohan Das
+
+Dear Ms. Siddiqui,
+
+I hope this email finds you well. 
+
+I am writing to politely inquire about the status of my application for the Data Analyst internship at Lumen Analytics (Reference: LA-INT-2291), which I submitted on 3 November. 
+
+I remain very enthusiastic about the opportunity to join your team and contribute to your data initiatives. However, I have recently received another internship offer and am required to provide them with a final decision by 10 December. 
+
+Lumen Analytics remains my top choice, and I would be grateful if you could let me know if it might be possible to receive an update on my application status before that date. 
+
+Thank you very much for your time, consideration, and assistance. 
+
+Best regards,
+
+Rohan Das  
+Final-year B.Tech Student  
+[Your Phone Number]  
+[Your LinkedIn Profile / Portfolio URL]",2,2,1,1,

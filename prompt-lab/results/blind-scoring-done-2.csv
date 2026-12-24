@@ -1,0 +1,73 @@
+﻿code,job,input,output,correct,faithful,format,tone,note
+B001,extract,E3,"{""item"":""hoodie"",""colour"":""grey"",""place"":""bench outside the canteen"",""date_lost"":""2026-03-20"",""time"":""13:15"",""contact_room"":""D-07"",""reward_offered"":true}",2,2,1,1,
+B002,summarise,S1,"- Water supply to Narmada Hostel will be off Thursday, 12 February from 9:00 am to 4:00 pm.  
+- Residents must store water the night before; drinking water cans will be available from 8:30 am on the ground floor.  
+- Laundry room stays closed until 5:00 pm; medical‑water requests can be arranged by contacting the warden’s office (room N‑001).",2,2,1,1,
+B003,email,M2,"Subject: Request for Relocation to a Lower Floor Room
+
+Dear Warden,
+
+I am writing to kindly request a move to a room on a lower floor due to a knee injury sustained in a sports accident. The injury makes stair climbing painful for the next six weeks, and I would greatly benefit from a room that is easier to access. I can share a letter from my physiotherapist to support this request.
+
+Thank you for your understanding and assistance in this matter.
+
+From: Divya Menon, room K-214",2,2,1,1,
+B004,extract,E4,"{""item"": ""keys"", ""colour"": ""red"", ""place"": ""in the basketball court"", ""date_lost"": null, ""time"": null, ""contact_room"": null, ""reward_offered"": false}",2,2,1,1,
+B005,extract,E3,"{""item"": ""hoodie"", ""colour"": ""grey"", ""place"": ""bench outside the canteen"", ""date_lost"": ""2026-03-20"", ""time"": ""13:15"", ""contact_room"": ""D-07"", ""reward_offered"": true}",2,2,1,1,
+B006,summarise,S4,"- 7‑8 November, 61 teams, 220+ students competed in HackRiver 2026, the institute’s 24‑hour hackathon.  
+- Byte Brigade won, earning ₹25,000 and a partner software company visit, for a tool warning attendance near the 75% limit.  
+- Event used 30% less printed paper than last year by moving all registration online.",2,2,1,1,
+B007,extract,E5,"{""item"":""earring"",""colour"":""silver"",""place"":""lab C-112, corridor"",""date_lost"":""2026-04-02"",""time"":""10:30"",""contact_room"":""K-302"",""reward_offered"":true}",2,2,1,1,
+B008,extract,E1,"{""item"": ""bottle"", ""colour"": ""black"", ""place"": ""central library reading hall"", ""date_lost"": ""2026-01-14"", ""time"": ""15:00"", ""contact_room"": ""K-214"", ""reward_offered"": false}",2,2,1,1,
+B009,email,M1,"Subject: Request for Extension on Mini-Project Report
+
+Dear Prof. S. Iyer,
+
+I am writing to request an extension of two more days for the mini-project report, with a new submission date of 29 November. I was ill with a viral fever from 22 to 25 November and was unable to complete the work on time. I have attached a doctor’s note as evidence of my condition.
+
+Thank you for considering my request.
+
+From: Neha Kulkarni, roll number 23CS041",2,2,1,1,
+B010,summarise,S3,"- The Robotics Club will compete in the inter‑college line‑follower contest on 18 October in Coimbatore.  
+- Two teams of three will be selected at trials on 25 September.  
+- Lab sessions shift to Fridays, 4:30 pm‑6:30 pm, in room D‑204.",2,2,1,1,
+B011,extract,E2,"{""item"": ""calculator"", ""colour"": ""blue"", ""place"": ""exam hall B"", ""date_lost"": ""2026-02-05"", ""time"": null, ""contact_room"": ""N-118"", ""reward_offered"": true}",2,2,1,1,
+B012,email,M5,"Subject: Request to Cancel Late Fine
+
+Dear Librarian,
+
+I kindly request the cancellation of a late fine of 35 rupees. I attempted to renew my book online on 11 October, but the portal was down all day, as shown in the attached screenshot.
+
+Thank you for your understanding.
+
+From: Sneha Patil, B.Sc. second year",2,2,1,1,
+B013,summarise,S5,"- Submission deadline moves from 20 November to 27 November due to the extra holiday.  
+- Each team must include an ER diagram and at least 15 sample rows per table in the report.  
+- Demo will be held in Lab C‑112; each team gets 10 minutes, schedule posted on portal by 22 November.",2,2,1,1,
+B014,email,M3,"Subject: Request for Update on Data Analyst Internship Application (LA-INT-2291)
+
+Dear Ms. Farah Siddiqui,
+
+I hope this message finds you well. I am writing to kindly request an update on my application for the Data Analyst internship, submitted on 3 November with reference code LA-INT-2291. I have recently received another offer and must respond by 10 December, so I would greatly appreciate any information regarding the status of my application.
+
+Thank you for your time and consideration. I look forward to hearing from you soon.
+
+From: Rohan Das  
+Final‑year B.Tech student",2,2,1,1,
+B015,email,M4,"Subject: Request to Forgive Missed Planning Meeting and Receive Notes
+
+Dear Aisha,
+
+I hope you are well. I am writing to apologise for missing the planning meeting on 9 September. I was at the hospital with a family member and could not attend. I kindly request that you forgive my absence and send me the notes from the meeting. I can take on the poster task for the upcoming debate and make up for my absence.
+
+Thank you for your understanding and assistance.
+
+From: Kabir Sharma  
+Society Member",2,2,1,1,
+B016,extract,E2,"{""item"":""calculator"",""colour"":""blue"",""place"":""exam hall B"",""date_lost"":""2026-02-05"",""time"":null,""contact_room"":""N-118"",""reward_offered"":true}",2,2,1,1,
+B017,extract,E5,"{""item"":""earring"",""colour"":""silver"",""place"":""lab C-112 or the corridor near it"",""date_lost"":""2026-04-02"",""time"":""10:30"",""contact_room"":""K-302"",""reward_offered"":true}",2,2,1,1,
+B018,extract,E4,"{""item"":""keychain"",""colour"":""red"",""place"":""basketball court"",""date_lost"":null,""time"":null,""contact_room"":null,""reward_offered"":false}",2,2,1,1,
+B019,summarise,S2,"- From 1 March, final‑year students may borrow up to 6 books for 21 days; others keep 4 books for 14 days.  
+- All students must return overdue books; those overdue >30 days cannot borrow until returned.  
+- Late fine remains 5 rupees per book per day; e‑books don’t count toward limits.",2,2,1,1,
+B020,extract,E1,"{""item"":""bottle"",""colour"":""black"",""place"":""central library reading hall"",""date_lost"":""2026-01-14"",""time"":""15:00"",""contact_room"":""K-214"",""reward_offered"":false}",2,2,1,1,
