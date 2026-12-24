@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 580" width="1150" height="580" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title>The prompt lab loop: write, run, check, score, decide</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0e7490"/></marker></defs>
+<rect width="1150" height="580" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#1e1b4b">The prompt lab loop: write, run, check, score, decide</text>
+<text x="30" y="56" font-size="13" fill="#475569">One main change per version. Every output is saved, checked and scored, so the winner is chosen on evidence.</text>
+<rect x="30" y="120" width="190" height="104" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="125.0" y="160.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">1 Write vN</text>
+<text x="125.0" y="177.0" font-size="11.5" fill="#475569" text-anchor="middle">prompts/&lt;job&gt;/vN.md</text>
+<text x="125.0" y="192.0" font-size="11.5" fill="#475569" text-anchor="middle">notes: what changed, why</text>
+<rect x="255" y="120" width="190" height="104" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="350.0" y="151.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">2 Run</text>
+<text x="350.0" y="168.5" font-size="11.5" fill="#475569" text-anchor="middle">python run_lab.py</text>
+<text x="350.0" y="183.5" font-size="11.5" fill="#475569" text-anchor="middle">fills {{input}}, calls the model</text>
+<text x="350.0" y="198.5" font-size="11.5" fill="#475569" text-anchor="middle">reuses saved outputs</text>
+<rect x="480" y="120" width="190" height="104" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="575.0" y="151.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">3 Check</text>
+<text x="575.0" y="168.5" font-size="11.5" fill="#475569" text-anchor="middle">bullets, limits, facts kept</text>
+<text x="575.0" y="183.5" font-size="11.5" fill="#475569" text-anchor="middle">JSON only, schema, fields</text>
+<text x="575.0" y="198.5" font-size="11.5" fill="#475569" text-anchor="middle">subject, placeholders, name</text>
+<rect x="705" y="120" width="190" height="104" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="800.0" y="151.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">4 Score blind</text>
+<text x="800.0" y="168.5" font-size="11.5" fill="#475569" text-anchor="middle">--blind: versions hidden</text>
+<text x="800.0" y="183.5" font-size="11.5" fill="#475569" text-anchor="middle">rubric: 0 to 6 per output</text>
+<text x="800.0" y="198.5" font-size="11.5" fill="#475569" text-anchor="middle">--unblind: back to versions</text>
+<rect x="930" y="120" width="190" height="104" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="1025.0" y="151.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">5 Decide</text>
+<text x="1025.0" y="168.5" font-size="11.5" fill="#475569" text-anchor="middle">human and automatic scores</text>
+<text x="1025.0" y="183.5" font-size="11.5" fill="#475569" text-anchor="middle">read the failed outputs</text>
+<text x="1025.0" y="198.5" font-size="11.5" fill="#475569" text-anchor="middle">winner, or one more change</text>
+<polyline points="220,172 253,172" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="445,172 478,172" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="670,172 703,172" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="895,172 928,172" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="1025,118 1025,92 125,92 125,118" fill="none" stroke="#0e7490" stroke-width="1.6" marker-end="url(#g)" stroke-dasharray="6 5"/>
+<text x="575" y="96" font-size="12" fill="#0e7490" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4">next version: one change, with its reason</text>
+<rect x="30" y="300" width="200" height="88" fill="#ecfeff"/><line x1="30" y1="300" x2="230" y2="300" stroke="#0e7490" stroke-width="2"/><line x1="30" y1="388" x2="230" y2="388" stroke="#0e7490" stroke-width="2"/>
+<text x="130.0" y="323.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">data/jobs.json</text>
+<text x="130.0" y="340.5" font-size="11.5" fill="#475569" text-anchor="middle">3 jobs x 5 fixed inputs</text>
+<text x="130.0" y="355.5" font-size="11.5" fill="#475569" text-anchor="middle">goals, facts to keep,</text>
+<text x="130.0" y="370.5" font-size="11.5" fill="#475569" text-anchor="middle">expected JSON</text>
+<polyline points="230,344 300,344 300,226" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="306" y="300" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">inputs</text>
+<rect x="330" y="300" width="210" height="88" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.4"/>
+<text x="435.0" y="323.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Your model</text>
+<text x="435.0" y="340.5" font-size="11.5" fill="#475569" text-anchor="middle">Gemini, Groq, Ollama or LM Studio</text>
+<text x="435.0" y="355.5" font-size="11.5" fill="#475569" text-anchor="middle">offline stand-in:</text>
+<text x="435.0" y="370.5" font-size="11.5" fill="#475569" text-anchor="middle">practice only</text>
+<polyline points="380,226 380,298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="374" y="268" font-size="12" fill="#475569" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4">prompt</text>
+<polyline points="425,298 425,226" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="431" y="268" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">reply</text>
+<rect x="600" y="300" width="300" height="88" fill="#ecfeff"/><line x1="600" y1="300" x2="900" y2="300" stroke="#0e7490" stroke-width="2"/><line x1="600" y1="388" x2="900" y2="388" stroke="#0e7490" stroke-width="2"/>
+<text x="750.0" y="323.5" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">results/</text>
+<text x="750.0" y="340.5" font-size="11.5" fill="#475569" text-anchor="middle">outputs/&lt;job&gt;/&lt;version&gt;/&lt;model&gt;.jsonl</text>
+<text x="750.0" y="355.5" font-size="11.5" fill="#475569" text-anchor="middle">summary.md: the tables</text>
+<text x="750.0" y="370.5" font-size="11.5" fill="#475569" text-anchor="middle">human-scores.csv: your scores</text>
+<polyline points="620,226 620,298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="626" y="268" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">saved</text>
+<polyline points="780,298 780,226" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="774" y="268" font-size="12" fill="#475569" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4">outputs</text>
+<polyline points="830,226 830,298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="836" y="268" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">scores</text>
+<polyline points="900,344 1025,344 1025,226" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1031" y="300" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">tables</text>
+<rect x="30" y="430" width="1090" height="104" rx="14" fill="#f5f7ff" stroke="#a5b4fc" stroke-width="1.6"/>
+<text x="44" y="451" font-size="13" font-weight="600" fill="#475569">Step 4: each job's winning prompt on a second model</text>
+<rect x="46" y="462" width="506.8" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="299.4" y="476" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">python run_lab.py --job extract --versions v3 --model groq:openai/gpt-oss-20b</text>
+<text x="46" y="506" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400">Same prompt files, same inputs, same settings line. Compare automatic and human scores, tokens, seconds and the kinds of mistakes.</text>
+<text x="30" y="564" font-size="12" fill="#64748b">EdVyro project pack. Fictional example for practice.</text>
+</svg>
